@@ -1,3 +1,3 @@
 # Welcome to the BluepillClock7Seg wiki!
-Hardware:
+Hardware: <br>
 [Bluepill board](bluepill)
